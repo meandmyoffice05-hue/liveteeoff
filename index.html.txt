@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Tee Off</title>
+</head>
+<body>
+  <h1>Live Tee Off</h1>
+  <p>Welcome to my website.</p>
+</body>
+</html>
